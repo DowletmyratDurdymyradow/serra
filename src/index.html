@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<title>SERRA — Дороги и машины</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f282a'/%3E%3Cpath d='M5 49L28 14L36 26L42 18L61 49H51L42 34L32 49H22L31 34L28 29L15 49Z' fill='white'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div class="vignette"></div>
+<main id="hud" hidden>
+  <header>
+    <div id="brand">
+      <svg viewBox="0 0 52 31" fill="currentColor" aria-hidden="true"><path d="M0 30 19 1l4.5 6.6L8.7 30ZM14 30 33 1l19 29h-9L33 14.4 22.8 30Z"/><path d="m28.1 30 5-7.6 5 7.6Z"/></svg>
+      SERRA
+    </div>
+    <button id="route" aria-label="Выбор карты"></button>
+    <button id="garage" class="glass" title="Гараж · G" aria-label="Гараж"></button>
+    <div class="space"></div>
+    <div id="tools">
+      <button id="sky" class="glass" aria-label="Погода, время суток и сезон" aria-expanded="false" aria-controls="popup"></button>
+      <button id="sound" class="glass square" title="Включить или выключить звук · M"></button>
+      <button id="camera" class="glass square" title="Сменить камеру · C"></button>
+      <button id="full" class="glass square" title="На весь экран · F"></button>
+      <button id="pause" class="glass square" title="Пауза и настройки · Esc"></button>
+    </div>
+  </header>
+  <footer>
+    <div id="cluster">
+      <div class="speed"><span id="gear">N</span><span id="speed">0</span><span class="unit">км/ч</span></div>
+      <div id="track"><div id="meter"></div></div>
+    </div>
+    <div id="middle">
+
+      <button id="cruise" class="glass" title="Включить или выключить автопилот"></button>
+      <button id="film" class="glass square" title="Кинорежим · V"></button>
+      <button id="help" class="glass square" title="Управление · ?"></button>
+    </div>
+    <div id="nav">
+      <div id="advice" hidden></div>
+      <canvas id="map" width="400" height="264"></canvas>
+      <div id="odometer"></div>
+    </div>
+  </footer>
+  <div id="touch">
+    <button class="glass" data-key="ArrowLeft" aria-label="Влево"></button>
+    <button class="glass" data-key="ArrowRight" aria-label="Вправо"></button>
+    <div class="space"></div>
+    <button class="glass" data-key="Space" aria-label="Ручник"></button>
+    <div class="space"></div>
+    <button class="glass" data-key="ArrowDown" aria-label="Тормоз"></button>
+    <button class="glass" data-key="ArrowUp" aria-label="Газ"></button>
+  </div>
+  <div id="startHint"><kbd>W</kbd> или <kbd>↑</kbd> для старта <span id="soundHint"> · <kbd>M</kbd> звук</span></div>
+  <div id="toast" role="status"></div>
+  <div id="popup" hidden></div>
+</main>
+<div id="filmTip">Кинорежим · Нажмите V или коснитесь экрана для выхода</div>
+<div id="backdrop" hidden>
+  <section id="panel" role="dialog" aria-modal="true" aria-label="Пауза"></section>
+</div>
+<div id="planner" hidden>
+  <section role="dialog" aria-modal="true" aria-labelledby="zone">
+    <div class="heading"><div><h2 id="zone"></h2><small id="roadTotal"></small></div><button id="navClose" aria-label="Закрыть карту">×</button></div>
+    <div id="mapArea">
+      <canvas id="overview"></canvas>
+      <div class="zoom"><button id="mapPlus" aria-label="Приблизить">+</button><button id="mapMinus" aria-label="Отдалить">−</button></div>
+    </div>
+    <div class="navFoot"><small id="navStatus"></small><button id="clearTrip">Убрать цель</button></div>
+    <div class="actions"><button id="startTrip">К поездке</button><button id="followTrip" class="primary">Автопилот</button></div>
+  </section>
+</div>
+<div id="start">
+  <strong>SERRA</strong>
+  <span>Готовим дорогу…</span>
+</div>
+<script>/*CODE*/</script>
+<!--LICENSES-->
+</body>
+</html>

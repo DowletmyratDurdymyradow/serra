@@ -1,0 +1,7 @@
+# LUMA
+
+Постер для экранов на эстакаде создан встроенным инструментом ImageGen. Исходный файл [luma.png](luma.png) встроен в сборку в формате WebP. Остальные надписи для города рисует скрипт city-art.mjs.
+
+## Запрос
+
+An original full-bleed vertical 2:3 holographic advertisement texture for a giant LED screen in a futuristic fictional city driving game. Flat poster artwork only, edge to edge. A breathtaking high contrast cinematic editorial closeup of one original 30 year old adult East Asian woman cyborg's face in left-facing three-quarter profile with a confident serene gaze down to the left. Striking hot pink and magenta backlit blunt bob haircut, electric cyan luminous eyes, gorgeous warm vivid coral pink skin lit by cool blue projected data, white enamel cybernetic cheek inlays, oversized dark reflective studio headphones with thin luminous circles and intricate chrome details. Dark glossy high collar jacket. Almost black violet background with strong luminous magenta halo ring behind her head. Slick luxury sci-fi fashion photography with delicate halftone textures and a few fine white technical markings and tiny barcodes. At the bottom across her jacket one large, impeccably typeset, extremely bold italic futuristic white logotype reads 'L U M A'. Avoid any other words. No scenery, street, frames, buildings, mockup, border or watermarks. Strong readable silhouette from afar.

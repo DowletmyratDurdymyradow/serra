@@ -1,0 +1,26 @@
+{
+  "name": "serra-drive",
+  "version": "6.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/track.test.mjs tests/highlands.test.mjs tests/conditions.test.mjs tests/fleet.test.mjs tests/roam.test.mjs tests/shoulder.test.mjs tests/scenery.test.mjs",
+    "atlas": "node tests/atlas.mjs",
+    "navigation": "node tests/navigation.mjs",
+    "check": "node tests/controls.mjs",
+    "cinema": "node tests/cinema.mjs && node tests/compare-cinema.mjs",
+    "details": "node tests/detail.mjs --before --full && node tests/detail.mjs --full && node tests/compare-cinema.mjs --release",
+    "benchmark": "node tests/journey.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^5.2.0",
+    "three": "0.174.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "esbuild": "0.25.12",
+    "playwright": "^1.59.0",
+    "pngjs": "^7.0.0"
+  }
+}
